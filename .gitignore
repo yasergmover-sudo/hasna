@@ -1,0 +1,26 @@
+# مخرجات البناء
+*.apk
+*.apk.idsig
+*.aab
+build/
+out/
+classes/
+dex/
+*.class
+*.dex
+*.zip
+
+# مفاتيح التوقيع — عمرها ما تتدفع
+*.keystore
+*.jks
+*.p12
+keystore.properties
+local.properties
+
+# بيئة وأدوات
+.gradle/
+.idea/
+*.iml
+__pycache__/
+*.pyc
+.DS_Store

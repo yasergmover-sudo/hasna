@@ -1,0 +1,101 @@
+[
+ {
+  "id": "riyad",
+  "n": "رياض الصالحين",
+  "a": "الإمام يحيى بن شرف النووي",
+  "src": "AhmedBaset/hadith-json (نص كلاسيكي ملك عام)",
+  "lic": "ملك عام · تحقق ١٠/١٠ مقابل sunnah.com",
+  "url": "https://raw.githubusercontent.com/AhmedBaset/hadith-json/main/db/by_book/other_books/riyad_assalihin.json",
+  "size": 2201714,
+  "cnt": 1896,
+  "dl": true
+ },
+ {
+  "id": "bukhari",
+  "n": "صحيح البخاري",
+  "a": "الإمام محمد بن إسماعيل البخاري",
+  "src": "fawazahmed0/hadith-api",
+  "lic": "Unlicense (الملك العام)",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari.min.json",
+  "size": 9409647,
+  "cnt": 7589,
+  "dl": true
+ },
+ {
+  "id": "muslim",
+  "n": "صحيح مسلم",
+  "a": "الإمام مسلم بن الحجاج",
+  "src": "fawazahmed0/hadith-api",
+  "lic": "Unlicense (الملك العام)",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-muslim.min.json",
+  "size": 8329204,
+  "cnt": 7563,
+  "dl": true
+ },
+ {
+  "id": "abudawud",
+  "n": "سنن أبي داود",
+  "a": "الإمام أبو داود السجستاني",
+  "src": "fawazahmed0/hadith-api",
+  "lic": "Unlicense (الملك العام)",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-abudawud.min.json",
+  "size": 6623115,
+  "cnt": 5274,
+  "dl": true
+ },
+ {
+  "id": "tirmidhi",
+  "n": "سنن الترمذي",
+  "a": "الإمام أبو عيسى الترمذي",
+  "src": "fawazahmed0/hadith-api",
+  "lic": "Unlicense (الملك العام)",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-tirmidhi.min.json",
+  "size": 6583667,
+  "cnt": 3998,
+  "dl": true
+ },
+ {
+  "id": "nasai",
+  "n": "سنن النسائي",
+  "a": "الإمام النسائي",
+  "src": "fawazahmed0/hadith-api",
+  "lic": "Unlicense (الملك العام)",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-nasai.min.json",
+  "size": 6447219,
+  "cnt": 5765,
+  "dl": true
+ },
+ {
+  "id": "ibnmajah",
+  "n": "سنن ابن ماجه",
+  "a": "الإمام ابن ماجه القزويني",
+  "src": "fawazahmed0/hadith-api",
+  "lic": "Unlicense (الملك العام)",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah.min.json",
+  "size": 4971752,
+  "cnt": 4343,
+  "dl": true
+ },
+ {
+  "id": "malik",
+  "n": "موطأ مالك",
+  "a": "الإمام مالك بن أنس",
+  "src": "fawazahmed0/hadith-api",
+  "lic": "Unlicense (الملك العام)",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-malik.min.json",
+  "size": 2008602,
+  "cnt": 1858,
+  "dl": true
+ },
+ {
+  "id": "qudsi",
+  "n": "الأحاديث القدسية",
+  "a": "أحاديث قدسية (٤٠)",
+  "src": "fawazahmed0/hadith-api",
+  "lic": "Unlicense (الملك العام)",
+  "url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-qudsi.min.json",
+  "size": 53273,
+  "cnt": 40,
+  "dl": true
+ }
+]
